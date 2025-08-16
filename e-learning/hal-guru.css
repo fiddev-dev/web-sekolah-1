@@ -1,0 +1,57 @@
+body {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+th,
+td {
+  gap: 10px;
+  padding: 10px;
+}
+.title {
+  padding: 7px;
+  background-color: blueviolet;
+  color: white;
+}
+.table {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+table {
+  border: 1px black solid;
+  padding: 10px;
+  align-items: center;
+  text-align: left;
+}
+table thead tr {
+  gap: 10px;
+  padding: 5px;
+}
+.form {
+  padding: 30px;
+}
+form {
+  display: grid;
+  padding: 20px;
+}
+input[type="text"],
+input[type="date"] {
+  padding: 20px;
+  width: 30%;
+}
+select {
+  width: 30%;
+  padding: 10px;
+}
+button {
+  background-color: rgb(155, 56, 194);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 10;
+}
+#kirim {
+  width: 30%;
+}
